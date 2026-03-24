@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Black">
+    <option name="sdkName" value="Remote Python 3.12.3 (sftp://root@connect.westb.seetacloud.com:13436/root/miniconda3/bin/python3)" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="/home/xyycyc/miniconda3/envs/samunet (2)" project-jdk-type="Python SDK" />
+  <component name="PythonCompatibilityInspectionAdvertiser">
+    <option name="version" value="3" />
+  </component>
+</project>

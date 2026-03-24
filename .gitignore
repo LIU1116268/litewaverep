@@ -1,0 +1,11 @@
+# 忽略数据和权重
+/datasplit/
+/workdir_litesam/
+*.npz
+*.pth
+*.log
+
+# 忽略 Python 缓存
+__pycache__/
+.ipynb_checkpoints/
+.vscode/

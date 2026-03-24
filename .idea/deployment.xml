@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PublishConfigData" autoUpload="Always" serverName="xyycyc@192.168.1.105:301 agent" remoteFilesAllowedToDisappearOnAutoupload="false">
+    <serverData>
+      <paths name="xyycyc@192.168.0.25:301 password">
+        <serverdata>
+          <mappings>
+            <mapping local="$PROJECT_DIR$" web="/" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="xyycyc@192.168.1.100:301 password">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/home/xyycyc/student/llqcuda0/segment_anymy" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="xyycyc@192.168.1.105:301 agent">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/home/xyycyc/student/llqcuda0/segment_anymy" local="$PROJECT_DIR$" web="/" />
+          </mappings>
+        </serverdata>
+      </paths>
+    </serverData>
+    <option name="myAutoUpload" value="ALWAYS" />
+  </component>
+</project>
